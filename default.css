@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body com Background */
+body {
+    font-family: 'Georgia', serif;
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)),
+    url('background.jpg') center/cover fixed;
+    background-color: #f5e6e6;
+    min-height: 100vh;
+}
+
+/* Header da Carta */
+.headerCarta {
+    text-align: center;
+    padding: 40px 20px;
+    background: rgba(90, 18, 18, 0.9);
+    color: white;
+    margin-bottom: 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.headerCarta h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5em;
+    letter-spacing: 3px;
+    font-weight: 900;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    margin: 0;
+}
+
+/* Artigo - Container Principal */
+.carta {
+    max-width: 750px;
+    margin: 40px auto;
+    background: rgba(255, 255, 255, 0.97);
+    border-radius: 15px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+    overflow: hidden;
+}
+
+/* Address - Data e Local */
+.cartaAdress {
+    font-style: normal;
+    padding: 30px 40px;
+    border-bottom: 2px solid #e0d4d4;
+    background: rgba(245, 230, 230, 0.5);
+    text-align: right;
+}
+
+.cartaAdress p {
+    font-size: 1em;
+    color: #666;
+    margin: 0;
+    font-style: italic;
+}
+
+/* Body da Carta */
+.cartaBody {
+    padding: 40px;
+    line-height: 1.9;
+    text-align: justify;
+}
+
+.saudacao {
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #5a1212;
+    margin-bottom: 25px;
+    display: block;
+}
+
+/* Parágrafo Principal */
+.corpoCarta {
+    text-indent: 2em;
+    margin-bottom: 0;
+    color: #333;
+    font-size: 1.05em;
+    letter-spacing: 0.5px;
+    line-height: 1.95;
+}
+
+/* Foto antes do Footer */
+.cartaFoto {
+    text-align: center;
+    padding: 30px 40px;
+    background: rgba(245, 230, 230, 0.3);
+    border-top: 2px solid #e0d4d4;
+}
+
+.cartaFoto img {
+    max-width: 350px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+    border: 6px solid white;
+    transition: transform 0.3s ease;
+}
+
+.cartaFoto img:hover {
+    transform: scale(1.03);
+}
+
+/* Footer - Assinatura */
+.cartaAssinatura {
+    padding: 25px 40px;
+    background: rgba(90, 18, 18, 0.95);
+    color: white;
+    text-align: center;
+    border-top: 3px solid #802020;
+}
+
+.cartaAssinatura p {
+    margin: 0;
+    font-size: 1.15em;
+    font-style: italic;
+    letter-spacing: 1px;
+}
